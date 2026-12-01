@@ -15,5 +15,5 @@ confirmbutton.addEventListener("click", function() {
     phase101.addEventListener("click", function() {
     canvas.style.display = "block";
     phase101.style.display = "none";
-});
+    });
 });
